@@ -244,7 +244,7 @@ React + Vite로 만든 관제 콘솔이다. 게이트웨이의 직원 API와 Web
 
 #### 🎬 시연 영상
 
-[🎥 시연 영상 보기](https://github.com/user-attachments/assets/%610a2acfa-c1b9-44d1-a796-67613651a0ab)
+[🎥 Demo Video (Live on AWS)](https://github.com/user-attachments/assets/%610a2acfa-c1b9-44d1-a796-67613651a0ab)
 
 #### 화면 구성
 
