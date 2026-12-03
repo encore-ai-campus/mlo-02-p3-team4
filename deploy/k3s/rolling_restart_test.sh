@@ -3,7 +3,7 @@
 # - 목적: kubectl rollout restart deployment/gateway 동안 요청이 끊기지 않는지 확인 (목표: 실패 0건)
 # - 입력: 인자 1 확인 주소(기본: 게이트웨이 Service의 /ready), 인자 2 시간(초, 기본 30), 인자 3 초당 요청 수(기본 10)
 # - 출력: 성공·실패 건수와 가용률
-# - 하지 않는 것: 파드 강제 종료, 노드 장애 (파드 1개 정상 종료 시험은 scripts/k3s_recovery_demo.py)
+# - 하지 않는 것: 파드 강제 종료, 노드 장애 (파드 1개 정상 종료 시험은 deploy/k3s/demo/k3s_recovery_demo.py)
 # 실행: bash deploy/k3s/rolling_restart_test.sh
 set -euo pipefail
 

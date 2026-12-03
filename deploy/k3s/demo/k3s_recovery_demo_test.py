@@ -12,8 +12,8 @@ import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from unittest.mock import patch
 
-ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location('recovery_demo', ROOT / 'scripts/k3s_recovery_demo.py')
+DEMO_DIR = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location('recovery_demo', DEMO_DIR / 'k3s_recovery_demo.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 

@@ -22,7 +22,7 @@ trap cleanup EXIT
 identity_enabled=true
 "${K[@]}" -n aegis rollout status deployment/gateway --timeout=180s
 "${K[@]}" -n aegis create configmap recovery-demo-script \
-  --from-file=scripts/k3s_recovery_demo.py --dry-run=client -o yaml | "${K[@]}" apply -f -
+  --from-file=deploy/k3s/demo/k3s_recovery_demo.py --dry-run=client -o yaml | "${K[@]}" apply -f -
 # 이전 시연 Job만 바꾼다. 쿠버네티스가 장애 주입을 다시 시도하지 않는다.
 "${K[@]}" -n aegis delete job recovery-demo --ignore-not-found --wait=true
 "${K[@]}" apply -f deploy/k3s/demo/recovery-job.yaml
